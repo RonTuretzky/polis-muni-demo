@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polis — Municipal Bonds, Direct</title>
+<meta name="description" content="Issuer-as-a-service for municipal bonds. A mock demo.">
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="brand-mark">◇</span>
+      <span class="brand-name">Polis</span>
+      <span class="brand-tag">municipal bonds, direct</span>
+    </a>
+    <nav class="topnav" id="topnav">
+      <a href="#/" data-nav="market">Marketplace</a>
+      <a href="#/issue" data-nav="issue">Issue a bond</a>
+      <a href="#/portfolio" data-nav="portfolio">My portfolio</a>
+    </nav>
+    <div class="topbar-right">
+      <span class="kyc-pill" id="kycPill" title="Mock KYC status">Not verified</span>
+      <span class="demo-pill">MOCK DEMO</span>
+    </div>
+  </header>
+
+  <main id="app"><!-- views render here --></main>
+
+  <footer class="footer">
+    <span>Polis — a non-functional mock for demonstration. No securities are offered. No blockchain. No real money.</span>
+  </footer>
+
+  <!-- Modal mount -->
+  <div id="modalRoot"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
